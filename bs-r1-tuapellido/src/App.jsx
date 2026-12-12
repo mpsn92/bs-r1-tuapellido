@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import heroImg from "./assets/hero.png";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "./assets/vite.svg";
@@ -9,7 +9,6 @@ import Skills from "./components/Skills";
 import ProjectCard from "./components/ProjectCard";
 import Footer from "./components/Footer";
 import { projects } from "./data/projects";
-import { useState, useEffect } from "react";
 
 function App() {
   const [darkMode, setDarkMode] = useState(false);

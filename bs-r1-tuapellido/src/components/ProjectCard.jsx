@@ -12,3 +12,4 @@ function ProjectCard({ project }) {
     </div>
   );
 }
+export default ProjectCard;
